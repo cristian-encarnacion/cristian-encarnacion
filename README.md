@@ -7,11 +7,11 @@
 
   <p>República Dominicana · Construyo productos de principio a fin.</p>
 
-  <a href="https://www.linkedin.com/in/cristian-encarnacion-8hbw">
+  <a href="https://www.linkedin.com/in/cristian-encarnacion-8hbw" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-1F1F24?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:cristianjosue0610@gmail.com">
+  <a href="mailto:cristianjosue0610@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Email-1F1F24?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
@@ -25,8 +25,6 @@ Soy desarrollador **Full Stack** y disfruto convertir ideas en productos.
 ### Contacto
 
 Si tienes una idea, un proyecto o simplemente quieres conectar, estoy a un mensaje de distancia.
-
-[LinkedIn](https://www.linkedin.com/in/cristian-encarnacion-8hbw) · [cristianjosue0610@gmail.com](mailto:cristianjosue0610@gmail.com)
 
 <div align="center">
   <sub>Hecho con intención desde República Dominicana 🇩🇴</sub>
