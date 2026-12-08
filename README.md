@@ -10,7 +10,6 @@
   <a href="https://www.linkedin.com/in/cristian-encarnacion-8hbw" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-1F1F24?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  &nbsp;
   <a href="mailto:cristianjosue0610@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Email-1F1F24?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
